@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "baihua-marketplace",
+  "description": "白话插件 marketplace——去 AI 味，说人话。",
+  "owner": { "name": "F2077" },
+  "plugins": [
+    {
+      "name": "baihua",
+      "description": "白话 — 全链路去 AI 味对话插件。覆盖对话/commit/PR/文档/注释，唯独不动代码逻辑。默认 ON，SessionStart 注入，无需命令。",
+      "source": ".",
+      "category": "productivity",
+      "license": "MIT",
+      "keywords": ["白话", "plain", "去ai味", "de-ai", "voice", "平实"],
+      "homepage": "https://github.com/F2077/baihua"
+    }
+  ]
+}

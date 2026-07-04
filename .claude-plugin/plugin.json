@@ -1,0 +1,7 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "baihua",
+  "version": "0.1.0",
+  "description": "白话 — 全链路去 AI 味对话插件。覆盖对话/commit/PR/文档/注释，唯独不动代码逻辑。默认 ON，SessionStart 注入。",
+  "author": { "name": "F2077" }
+}

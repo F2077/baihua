@@ -1,0 +1,6 @@
+.remember/
+.claude/
+.playwright-mcp/
+.superpowers/
+*.pyc
+__pycache__/
